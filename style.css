@@ -1,12 +1,12 @@
 :root {
   --font-main: BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-size-main: 13px;
-  --font-size-name: clamp(20px, 4.5vw, 32px);
+  --font-size-main: 14px;
+  --font-size-name: clamp(28px, 4.5vw, 32px);
   --font-size-nav: clamp(12px, 2vw, 28px);
-  --font-size-home-sidebar: 12px;
+  --font-size-home-sidebar: 13px;
   --font-size-publication-link: 12px;
-  --font-size-award: 12px;
-  --font-size-profile-details: 12px;
+  --font-size-award: 13px;
+  --font-size-profile-details: 13px;
   --font-size-paper-award-label: 11px;
   --color-text: rgb(54, 54, 56); /* Color source: https://developer.apple.com/design/human-interface-guidelines/color */
   --color-text-accent: rgb(108, 108, 112);
@@ -122,7 +122,7 @@ main {
 h2 { 
   font-size: 21px;
   font-weight: 500;
-  margin: 0 0 5px 0;
+  margin: 0 0 15px 0;
 }
 
 .content h2:not(:first-child) { margin-top: 15px; }

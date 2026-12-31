@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priyanka Nanayakkara</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico.png">
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/5.6.1/js-yaml.umd.min.js"></script>
+  <script defer src="loadPublications.js"></script>
+
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <a class="name" href="#home">Priyanka Nanayakkara</a>
+        <nav aria-label="Main navigation">
+          <a class = "nav_link" href="#">About</a>
+          <a class = "nav_link" href="#publications">Publications</a>
+          <a class = "nav_link" href="#teaching">Teaching</a>
+          <a class = "nav_link" href="#policy">Policy</a>
+        </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <aside class="profile">
+      <img alt="Headshot" src="images/profile-online.jpeg">
+      <p>Postdoctoral Associate<br>Computer Science<br>Georgetown University</p>
+      <p class="profile-link"><a href="mailto:priyanka.nanayakkara@georgetown.edu">priyanka.nanayakkara@<br>georgetown.edu</a></p>
+      <p class="profile-link"><a href="https://scholar.google.com/citations?user=tXiIwacAAAAJ&hl=en&oi=ao" target="_blank">Google Scholar &#8599;</a><br><a href="https://www.linkedin.com/in/priyanka-nanayakkara" target="_blank">LinkedIn &#8599;</a></p>
+    </aside>
+
+    <section class="content" aria-label="Main content" tabindex="0">
+        
+      <div class="home" id="home"></div>
+      <div class="page" id="publications"></div>
+      <div class="page" id="teaching"></div>
+      <div class="page" id="policy"></div>
+
+    </section>
+
+    <aside class="home-sidebar">
+
+      <section class="news">
+        <h2>News</h2>
+        <article><time datetime="2026-12">December 2026</time><p>I'm serving on the PC for the <a href="https://advml-frontier.github.io/satml2027/" target="_blank">IEEE SaTML '27 Workshop on Human-Centered Trustworthy Machine Learning</a>.</p></article>
+      
+        <article><time datetime="2026-11">October 2026</time><p>I'm guest lecturing in Dan Votipka (Tufts)'s course on <a href="https://www.cs.tufts.edu/comp/113/" target="_blank">Human Factors in Security and Privacy</a>.</p></article>
+      
+        <article><time datetime="2026-3">March 2026</time><p>Our <a href="https://ieeexplore.ieee.org/abstract/document/11573365" target="_blank">paper</a> developing a living repository (i.e., registry) of real-world
+          differential privacy deployments has been accepted to IEEE S&P 2026. The U.S. National Institute of Standards and Technology (NIST) has <a href="https://csrc.nist.gov/pubs/ir/8588/ipd" target="_blank">formally proposed</a> hosting a <a href="https://registry.opendp.org/deployments-registry/" target="_blank">deployed version</a> of the repository.
+        </p></article>
+      </section>
+
+      <section class="funding">
+        <h2>Research Funding</h2>
+        <p><a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2429838" target="_blank">NSF ReDDDoT Phase 2: Enabling Participatory Privacy Protections for AI Training Data</a> <br> $1.5m &middot; 2024-27 <br>
+          <span class="funding-details">co-authored with danah boyd (Cornell), Rachel Cummings (Columbia), Gabriel Kaptchuk (UMD), Jayshree Sarathy (Northeastern), Elissa Redmiles (Georgetown)</span>
+
+        <p>Harvard Center for Research on Computation & Society Postdoctoral Fellowship &middot; 2024-25</p>
+
+        <p><a href="https://cogsci.northwestern.edu/graduate/funding_for_graduate_specialists/" target="_blank">Northwestern Advanced Cognitive Science Fellowship</a> &middot; 2020-21</p>
+      </section>
+
+    </aside>
+  
+  </main>
+
+  <script>
+      // Load HTML files
+      function loadHTML(id, file) {
+          fetch(file)
+              .then(response => response.text())
+              .then(html => {
+                  document.getElementById(id).innerHTML = html;
+              });
+      }
+
+      loadHTML("home", "pages/home.html");
+      loadHTML("publications", "pages/publications.html");
+      loadHTML("teaching", "pages/teaching.html");
+      loadHTML("policy", "pages/policy.html");
+
+      // Populate publications and policy lists
+      document.addEventListener("DOMContentLoaded", () => {
+        loadPublications(div_id = "selected-publication-list", selected=true); // selected publications
+        loadPublications(div_id = "publication-list", workshop = false, working = false, selected = false); // all publications except workshop and working papers
+        loadPublications(div_id = "workshop-list", selected = false, workshop = true, working = false); // workshop papers
+        loadPublications(div_id = "working-list", selected = false, workshop = null, working = true); // working papers
+        loadPolicy(div_id = "policy-list", yaml="publications/policy.yaml"); // policy memos, public comments, etc.
+        loadPolicy(div_id = "public-writing-list", yaml="publications/public-writing.yaml"); // public writing
+      });
+
+    window.addEventListener("hashchange", function () {
+        window.scrollTo(0, 0);
+    });
+  </script>
+
+</body>
+</html>

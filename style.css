@@ -1,0 +1,266 @@
+:root {
+  --font-main: BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-size-main: 13px;
+  --font-size-name: clamp(20px, 4.5vw, 32px);
+  --font-size-nav: clamp(12px, 2vw, 28px);
+  --font-size-home-sidebar: 12px;
+  --font-size-publication-link: 12px;
+  --font-size-award: 12px;
+  --font-size-profile-details: 12px;
+  --font-size-paper-award-label: 11px;
+  --color-text: rgb(54, 54, 56); /* Color source: https://developer.apple.com/design/human-interface-guidelines/color */
+  --color-text-accent: rgb(108, 108, 112);
+  --color-link: rgb(30,110,244);
+  --color-header: rgb(30,110,244);
+  --color-accent: rgb(254, 223, 67);
+  --max-width: 1400px;
+  --padding-horizontal: clamp(16px, 3vw, 40px);
+}
+
+* { box-sizing: border-box; }
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-text);      
+}
+
+body {
+  margin: 0;
+  padding: 0; 
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-main);
+  color: var(--color-text);
+  font-size: var(--font-size-main);
+}
+
+.highlight{
+  background-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+#publications, #teaching, #policy {
+  scroll-margin-top: 100vh; /* When clicking on a page when already on that page, go to the top. */
+}
+
+.nav_link{
+  color: white;
+  font-size: clamp(14px, 2.5vw, 16px);
+}
+
+a { 
+  color: var(--color-link);
+  text-decoration: none;
+ }
+
+p { line-height: 1.5; }
+
+a:hover {font-weight: 600;}
+
+header {
+    background: var(--color-header);
+    width: 100%;
+    position: sticky;
+    z-index: 1000;
+    top: 0; /* position, z-index, top make the header sticky so it stays in place when scrolling down */
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px var(--padding-horizontal);
+    max-width: var(--max-width);
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+.name { 
+        font-size: var(--font-size-name);
+        font-weight: 400;
+        color: white;
+}
+
+nav { 
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--font-size-nav);
+}
+
+main { 
+  display: grid; grid-template-columns: 220px minmax(0, 1fr) 240px;
+  gap: 40px;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px var(--padding-horizontal); 
+  align-items: start;
+}
+
+.profile { 
+  overflow-wrap: anywhere; 
+}
+
+.profile img { 
+  width: 100%;
+  display: block; 
+}
+
+.profile-link{
+  font-size: var(--font-size-profile-details);
+}
+
+.content { 
+  overflow-y: visible;
+  padding-right: 20px;
+  min-height: 0; 
+}
+
+h2 { 
+  font-size: 21px;
+  font-weight: 500;
+  margin: 0 0 5px 0;
+}
+
+.content h2:not(:first-child) { margin-top: 15px; }
+
+article { margin-bottom: 24px; }
+article p { margin: 0px 0; }
+
+.publication { 
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 7px;
+}
+
+.publication-link{
+  font-size: var(--font-size-publication-link);
+}
+
+.publication img { 
+  width: 150px; 
+  height: 100x;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: none;
+  border: 1px solid rgb(229, 229, 234);
+  border-radius: 7px;
+}
+
+.publication img:hover { opacity: 0.5; }
+
+.publication div { min-width: 0; }
+
+.paper-award-label{
+  font-size: var(--font-size-paper-award-label);
+  background: var(--color-accent);
+  padding: 3px 7px 3px 7px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+
+.home-sidebar p { font-size: var(--font-size-home-sidebar); }
+
+.funding-details {
+  color: var(--color-text-accent);
+  font-style: italic;
+}
+
+time { 
+  font-size: var(--font-size-home-sidebar);
+  color: var(--color-text-accent);
+}
+
+.course{
+  padding-left: 20px;
+}
+.course h4 {
+  margin-bottom: 0px;
+}
+
+.course span{
+  font-weight: normal;
+}
+
+.page { display: none; }
+
+.page:target { display: block; }
+
+.content:has(.page:target) .home { display: none; }
+
+main:has(.page:target) { grid-template-columns: minmax(0, 1fr); }
+
+main:has(.page:target) > aside { display: none; }
+
+@media (max-width: 959px), (max-height: 500px) {
+  body { height: auto; }
+  
+  header { 
+    flex-wrap: wrap; 
+    gap: 12px; 
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+ 
+  nav { 
+    flex-wrap: wrap;
+    gap: 20px; 
+  }
+  
+  main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  
+  .profile img { max-width: 220px; }
+  
+  .content { 
+    overflow: visible;
+    padding-right: 0; 
+  }
+
+  .publication {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    row-gap: 0;
+  }
+
+  .publication > div {
+    display: contents;
+  }
+
+  .publication p:not(.publication-title) {
+    grid-column: 1 / -1;
+  }
+
+}
+
+#home > p:first-child {
+  margin-top: 0;
+}
+
+.award {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+    padding: 3px 0;
+    font-size: var(--font-size-award);
+}
+
+.award-org {
+    color: var(--color-text-accent);
+}
+
+.award-detail{
+  font-style: italic;
+}

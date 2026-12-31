@@ -1,0 +1,154 @@
+- title: Eliciting Security Preferences for Participatory AI
+  authors: Priyanka Nanayakkara, Jayshree Sarathy, Luc Wathieu, Rachel Cummings, Gabriel Kaptchuk, Elissa M. Redmiles
+  venue: Early version in AAAI Workshop on Privacy-Preserving AI 2025
+  image: images/thumbnails/working.png
+  working: true
+
+- title: 'Transparency With Control: How Users Respond to AI Chatbots Modeling Them'
+  authors: 'Priyanka Nanayakkara, Lena Armstrong, Fernanda Viégas, Martin Wattenberg'
+  working: true
+  image: images/thumbnails/working.png
+
+- title: 'Making Privacy Public: Toward a Differential Privacy Deployment Registry'
+  authors: Priyanka Nanayakkara, Elena Ghazi, Salil Vadhan
+  venue: IEEE Security & Privacy 2026
+  url: https://ieeexplore.ieee.org/abstract/document/11573365
+  image: images/thumbnails/registry.png
+  award: Best poster, NYC Privacy Day
+  blog: https://opendp.org/2025/11/25/launching-the-differential-privacy-deployments-registry/
+  selected: true
+
+- title: '“Having Confidence in My Confidence Intervals”: How Data Users Engage with Privacy-Protected Wikipedia Data'
+  authors: Hal Triedman, Jayshree Sarathy, Priyanka Nanayakkara, Rachel Cummings, Gabriel Kaptchuk, Sean Kross, and Elissa M. Redmiles
+  venue: CHI 2026
+  url: https://dl.acm.org/doi/10.1145/3772318.3791573
+  image: images/thumbnails/wikipedia.png
+  talk: 
+    - https://www.youtube.com/watch?v=KuBdEB-dDcw
+  other:
+    - name: study materials
+      url: https://jayshreesarathy.net/wikipedia-study.html
+
+- title: 'Trust and Friction: Negotiating How Information Flows Through Decentralized Social Media'
+  authors: Sohyeon Hwang, Priyanka Nanayakkara, Yan Shvartzshnaider
+  venue: CSCW 2025
+  award: Best Paper Honorable Mention
+  url: https://arxiv.org/pdf/2503.02150
+  blog: https://medium.com/acm-cscw/who-do-you-trust-with-your-social-media-data-when-no-one-or-everyone-is-in-charge-783b212057de
+  image: images/thumbnails/fediverse.png
+  selected: true
+
+- title: 'Models Matter: Setting Accurate Privacy Expectations for Local and Central Differential Privacy'
+  authors: Mary Anne Smart, Priyanka Nanayakkara, Rachel Cummings, Gabriel Kaptchuk, Elissa Redmiles
+  venue: PETS 2025
+  url: https://petsymposium.org/popets/2025/popets-2025-0150.pdf
+  award: Spotlight @ TPDP
+  image: images/thumbnails/pets25.png
+  talk: https://www.youtube.com/watch?v=8Cc0u606VxA
+
+- title: 'Measure-Observe-Remeasure: An Interactive Paradigm for Differentially-Private Exploratory Analysis'
+  authors: Priyanka Nanayakkara, Hyeok Kim, Yifan Wu, Ali Sarvghad, Narges Mahyar, Gerome Miklau, Jessica Hullman
+  venue: IEEE Security & Privacy 2024
+  url: https://arxiv.org/pdf/2406.01964
+  image: images/thumbnails/mor.png
+  talk: https://www.youtube.com/watch?v=srk7GXcKre4
+  selected: true
+
+- title: 'REFORMS: Consensus-based Recommendations for Machine-learning-based Science'
+  authors: Sayash Kapoor, Emily Cantrell, Kenny Peng, Thanh Hien Pham, Christopher A. Bail, Odd Erik Gundersen, Jake M. Hofman, Jessica Hullman, Michael A. Lones, Momin M. Malik, Priyanka Nanayakkara, Russell A. Poldrack, Inioluwa Deborah Raji, Michael Roberts, Matthew J. Salganik, Marta Serra-Garcia, Brandon M. Stewart, Gilles Vandewiele, Arvind Narayanan
+  venue: Science Advances (2024)
+  url: https://www.science.org/doi/10.1126/sciadv.adk3452
+  image: images/thumbnails/reforms.png
+  other:
+    - name: 'project page'
+      url: https://reforms.cs.princeton.edu/
+
+- title: What to Consider When Considering Differential Privacy for Policy
+  authors: Priyanka Nanayakkara and Jessica Hullman
+  venue: Policy Insights from the Behavioral and Brain Sciences (2024)
+  url: https://arxiv.org/pdf/2409.11680
+  image: images/thumbnails/DP-policy.png
+  other:
+    - name: policy brief by IPR
+      url: https://www.ipr.northwestern.edu/nanayakkara-hullman-policybrief-2025.pdf
+
+- title: What Are the Chances? Explaining the Epsilon Parameter in Differential Privacy
+  authors: Priyanka Nanayakkara, Mary Anne Smart, Rachel Cummings, Gabriel Kaptchuk, Elissa Redmiles
+  venue: USENIX Security 2023
+  url: https://www.usenix.org/system/files/usenixsecurity23-nanayakkara.pdf
+  blog: https://cdt.org/insights/youll-probably-be-protected-explaining-differential-privacy-guarantees/
+  image: images/thumbnails/usenix23.png
+  talk: https://www.youtube.com/watch?v=8Cc0u606VxA
+  award: 
+    - Spotlight @ TPDP
+  selected: true
+
+- title: Whose Policy? Privacy Challenges of Decentralized Platforms
+  authors: Sohyeon Hwang, Priyanka Nanayakkara, Yan Shvartzshnaider
+  venue: Design Policy Workshop, CHI 2023
+  url: https://www.sohyeonhwang.com/docs/CHI2023_Workshop_DesignPolicy.pdf
+  image: images/thumbnails/fediverse.png
+  workshop: true
+
+- title: What’s Driving Conflicts in Debates around Differential Privacy for the U.S. Census
+  authors: Priyanka Nanayakkara and Jessica Hullman
+  venue: IEEE S&P Magazine 2022
+  url: https://priyakalot.github.io/papers/Whats_Driving_Conflicts_Around_Differential_Privacy_for_the_U.S._Census.pdf
+  image: images/thumbnails/census.png
+
+- title: Examining Responsibility and Deliberation in AI Impact Statements and Ethics Reviews
+  authors: David Liu, Priyanka Nanayakkara, Sarah Sakha, Grace Abuhamad, Su Lin Blodgett, Nicholas Diakopoulos, Jessica Hullman, Tina Eliassi-Rad
+  venue: AIES 2022
+  url: https://eliassi.org/papers/davidliu-aies2022.pdf
+  image: images/thumbnails/AI-impacts.png
+  award: Recognition by Stanford AI100 Initiative
+
+- title: 'The Worst of Both Worlds: A Comparative Analysis of Errors in Learning from Data in Psychology and Machine Learning'
+  authors: Jessica Hullman, Sayash Kapoor, Priyanka Nanayakkara, Andrew Gelman, Arvind Narayanan
+  venue: AIES 2022
+  url: https://arxiv.org/pdf/2203.06498.pdf
+  image: images/thumbnails/aies22.png
+
+- title: Visualizing Privacy-Utility Tradeoffs in Differentially Private Data Releases
+  authors: Priyanka Nanayakkara, Johes Bater, Xi He, Jessica Hullman, Jennie Rogers
+  venue: PETS 2022
+  url: https://petsymposium.org/2022/files/papers/issue2/popets-2022-0058.pdf
+  image: images/thumbnails/vip.png
+  award: 
+    - Featured in Microsoft Research Summit
+    - Spotlight @ TPDP
+  blog: 
+    - https://medium.com/multiple-views-visualization-research-explained/visualizing-the-accuracy-privacy-trade-off-to-improve-budget-decisions-with-differential-privacy-66fc3efb34a
+    - https://medium.com/technically-social/visualizing-privacy-trade-offs-for-sensitive-data-af0f57053517
+  other:
+    - name: demo 
+      url: https://priyakalot.github.io/ViP-demo/
+  talk:
+    - https://icml.cc/virtual/2022/20846
+    - https://youtu.be/2uNLBFg23VI?t=2229
+  selected: true
+
+- title: Unpacking the Expressed Consequences of AI Research in Broader Impact Statements
+  authors: Priyanka Nanayakkara, Jessica Hullman, Nicholas Diakopoulos
+  venue: AIES 2021
+  url: https://arxiv.org/pdf/2105.04760.pdf
+  image: images/thumbnails/unpacking.png
+  blog: https://medium.com/technically-social/heres-how-ai-researchers-are-thinking-about-the-societal-impacts-of-ai-b82fc3f29b4d
+  talk: https://slideslive.com/38956125/unpacking-the-expressed-consequences-of-ai-research-in-broader-impact-statements
+  award: Recognition by Stanford AI100 Initiative
+  selected: true
+
+- title: Anticipatory Ethics and the Role of Uncertainty
+  authors: Priyanka Nanayakkara, Nicholas Diakopoulos, Jessica Hullman
+  venue: Navigating the Broader Impacts of AI Research Workshop, NeurIPS 2020
+  url: https://arxiv.org/pdf/2011.13170.pdf
+  talk: https://slideslive.com/38941958/anticipatory-ethics-and-the-role-of-uncertainty
+  image: images/thumbnails/nbair2020.png
+  workshop: true
+
+- title: Toward Better Communication of Uncertainty in Science Journalism
+  authors: Priyanka Nanayakkara and Jessica Hullman
+  venue: Computation + Journalism 2020
+  url: https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/0/367/files/2020/02/CJ_2020_paper_46.pdf
+  image: images/thumbnails/cj2020.png
+  workshop: true

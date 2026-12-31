@@ -111,7 +111,6 @@ main {
 
 .profile-link{
   font-size: var(--font-size-profile-details);
-  font-variant-emoji: text;
 }
 
 .content { 

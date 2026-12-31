@@ -75,26 +75,28 @@
   <script>
       // Load HTML files
       function loadHTML(id, file) {
-          fetch(file)
+          return fetch(file)
               .then(response => response.text())
               .then(html => {
                   document.getElementById(id).innerHTML = html;
               });
       }
 
-      loadHTML("home", "pages/home.html");
-      loadHTML("publications", "pages/publications.html");
-      loadHTML("teaching", "pages/teaching.html");
-      loadHTML("policy", "pages/policy.html");
-
-      // Populate publications and policy lists
       document.addEventListener("DOMContentLoaded", () => {
-        loadPublications(div_id = "selected-publication-list", selected=true); // selected publications
-        loadPublications(div_id = "publication-list", workshop = false, working = false, selected = false); // all publications except workshop and working papers
-        loadPublications(div_id = "workshop-list", selected = false, workshop = true, working = false); // workshop papers
-        loadPublications(div_id = "working-list", selected = false, workshop = null, working = true); // working papers
-        loadPolicy(div_id = "policy-list", yaml="publications/policy.yaml"); // policy memos, public comments, etc.
-        loadPolicy(div_id = "public-writing-list", yaml="publications/public-writing.yaml"); // public writing
+          Promise.all([
+              loadHTML("home", "pages/home.html"),
+              loadHTML("publications", "pages/publications.html"),
+              loadHTML("teaching", "pages/teaching.html"),
+              loadHTML("policy", "pages/policy.html")
+          ]).then(() => {
+              loadPublications("selected-publication-list", true);
+              loadPublications("publication-list", false, false, false);
+              loadPublications("workshop-list", false, true, false);
+              loadPublications("working-list", false, null, true);
+      
+              loadPolicy("policy-list", "publications/policy.yaml");
+              loadPolicy("public-writing-list", "publications/public-writing.yaml");
+          });
       });
 
     window.addEventListener("hashchange", function () {

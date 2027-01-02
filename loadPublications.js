@@ -39,10 +39,10 @@ function loadPublications(div_id, selected = false, workshop = null, working = n
                                 }
                             </p>
 
-                            <p>${p.authors}</p>
+                            <p class="publication-authors">${p.authors}</p>
 
                             ${p.venue || awards.length ? `
-                                <p>
+                                <p class="publication-venue">
                                     ${p.venue || ""}
                                     ${awards.map(award =>
                                         `<span class="paper-award-label">${award}</span>`
